@@ -1,9 +1,9 @@
 <?php
-$host     = 'localhost';
-$port     = '5432';
-$dbname   = 'danus';
-$user     = 'postgres';
-$password = 'raranyaangkasa6';
+$host     = 'DB_HOST';
+$port     = 'DB_PORT';
+$dbname   = 'DB_NAME';
+$user     = 'DB_USER';
+$password = 'DB_PASSWORD';
 
 $conn = pg_connect("host=$host port=$port dbname=$dbname user=$user password=$password");
 if (!$conn) {
